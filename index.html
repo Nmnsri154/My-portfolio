@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta
+      name="description"
+      content="Portfolio of Naman Srivastava, software and web developer with experience in web development and Python."
+    />
+    <title>Naman Srivastava | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="starscape" aria-hidden="true"></canvas>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home"><span class="brand-mark">N</span> Naman<span class="brand-dot">.</span></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-lg-2 nav-cta">
+              <a
+                class="btn btn-sm btn-github"
+                href="https://github.com/Nmnsri154"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit GitHub profile (opens in a new tab)"
+                ><i class="bi bi-github me-1"></i> GitHub</a
+              >
+            </li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-sm btn-primary-glow" href="assets/Naman-Resume.pdf" download
+                >Download resume <i class="bi bi-download ms-1"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section id="home" class="hero section-pad">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7 hero-copy">
+              <div class="eyebrow"><span class="status-dot"></span> Software Developer&nbsp; / &nbsp;Web Developer</div>
+              <p class="hero-greeting">Hello, I’m</p>
+              <h1>Naman <span>Srivastava.</span></h1>
+              <h2 class="hero-role">Software Developer <span class="role-line"></span></h2>
+              <p class="hero-intro">
+                Computer Science and Engineering graduate with hands-on experience in Web Development and Python.
+                Interested in building scalable web applications, RESTful APIs and data-driven solutions.
+              </p>
+              <div class="d-flex flex-wrap gap-3 hero-actions">
+                <a class="btn btn-primary-glow" href="#projects"
+                  >Explore projects <i class="bi bi-arrow-down-right ms-2"></i></a
+                ><a class="btn btn-quiet" href="#contact">Get in touch <i class="bi bi-arrow-up-right ms-2"></i></a>
+              </div>
+              <div class="hero-contact">
+                <a href="mailto:birusrivastava168@gmail.com"
+                  ><i class="bi bi-envelope"></i> birusrivastava168@gmail.com</a
+                ><a href="https://linkedin.com/in/naman-srivastava9004" target="_blank" rel="noopener noreferrer"
+                  ><i class="bi bi-linkedin"></i> LinkedIn</a
+                ><a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+                  ><i class="bi bi-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="hero-visual">
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <div class="hero-glow" aria-hidden="true"></div>
+                <div class="profile-frame">
+                  <img class="profile-photo" src="images/124-profile.png" alt="Portrait of Naman Srivastava" />
+                  <div class="frame-corner corner-tl"></div>
+                  <div class="frame-corner corner-br"></div>
+                </div>
+                <div class="floating-chip chip-code">
+                  <i class="bi bi-code-slash"></i><span>Build<br /><b>with purpose</b></span>
+                </div>
+                <div class="floating-chip chip-stack">
+                  <span class="mini-stack">Python · React<br />Node · MongoDB</span
+                  ><i class="bi bi-braces-asterisk"></i>
+                </div>
+                <div class="visual-caption">SOFTWARE <span>×</span> WEB</div>
+              </div>
+            </div>
+          </div>
+          <a href="#about" class="scroll-cue"><span></span> Scroll to explore</a>
+        </div>
+      </section>
+      <section id="about" class="section-pad section-border">
+        <div class="container">
+          <div class="section-heading about-heading text-center mx-auto">
+            <span class="section-kicker about-kicker">About</span>
+            <h2>Engineering ideas into <span>solutions.</span></h2>
+          </div>
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <div class="about-visual">
+                <div class="about-glow" aria-hidden="true"></div>
+                <div class="about-photo-card">
+                  <img class="about-profile-photo" src="images/pers.jpg" alt="Desk setup with a portrait displayed on the monitor" />
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <p class="body-copy">
+                Computer Science and Engineering graduate with hands-on experience in Web Development and Python.
+                Interested in building scalable web applications, RESTful APIs and data-driven solutions. Knowledge of
+                React.js, Node.js, Express.js and MongoDB.
+              </p>
+              <div class="detail-grid">
+                <div>
+                  <span class="detail-icon"><i class="bi bi-mortarboard"></i></span>
+                  <div><small>Degree</small><strong>B.Tech, Computer Science</strong></div>
+                </div>
+                <div>
+                  <span class="detail-icon"><i class="bi bi-geo-alt"></i></span>
+                  <div><small>Based in</small><strong>India</strong></div>
+                </div>
+              </div>
+              <a class="text-link" href="assets/Naman-Resume.pdf" download
+                >Download my resume <i class="bi bi-download ms-2"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="section-pad section-border">
+        <div class="container">
+          <div class="section-heading text-center mx-auto">
+            <span class="section-kicker">Technical toolkit</span>
+            <h2>Skills for building <span>what’s next.</span></h2>
+            <p class="body-copy">Technologies and foundations listed in my experience and education.</p>
+          </div>
+          <div class="row g-3 skill-grid">
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-terminal"></i></span><span class="skill-index">01</span>
+                </div>
+                <h3>Programming Languages</h3>
+                <div class="skill-tags"><span>C</span><span>Python</span><span>JavaScript</span></div>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-window"></i></span><span class="skill-index">02</span>
+                </div>
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                  <span>HTML5</span><span>CSS3</span><span>React.js</span><span>Bootstrap</span>
+                </div>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-hdd-network"></i></span><span class="skill-index">03</span>
+                </div>
+                <h3>Backend Development</h3>
+                <div class="skill-tags"><span>Node.js</span><span>Express.js</span><span>REST API</span></div>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-database"></i></span><span class="skill-index">04</span>
+                </div>
+                <h3>Database</h3>
+                <div class="skill-tags"><span>MongoDB</span><span>SQL</span></div>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-tools"></i></span><span class="skill-index">05</span>
+                </div>
+                <h3>Developer Tools</h3>
+                <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Postman</span></div>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-top">
+                  <span class="skill-icon"><i class="bi bi-cpu"></i></span><span class="skill-index">06</span>
+                </div>
+                <h3>Core Computer Science</h3>
+                <div class="skill-tags">
+                  <span>Data Structures</span><span>OOP</span><span>Operating Systems</span
+                  ><span>Computer Networks</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="section-pad section-border">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-kicker">Experience</span>
+            <h2>Learning through <span>hands-on work.</span></h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-entry">
+              <span class="timeline-dot"></span><span class="timeline-date">JUL 2022 — AUG 2022</span>
+              <div class="timeline-card">
+                <span class="timeline-icon"><i class="bi bi-code-square"></i></span>
+                <div>
+                  <h3>Web Development Intern</h3>
+                  <p class="timeline-org">SoftPro India <span>· Lucknow, India</span></p>
+                  <ul>
+                    <li>Developed responsive web applications using HTML, CSS, JavaScript and Bootstrap.</li>
+                    <li>Built a job-alert email notification module using Python, Django and PyCharm.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-entry">
+              <span class="timeline-dot"></span><span class="timeline-date">JAN 2022 — FEB 2022</span>
+              <div class="timeline-card">
+                <span class="timeline-icon"><i class="bi bi-server"></i></span>
+                <div>
+                  <h3>Backend Development Trainee</h3>
+                  <p class="timeline-org">Brahmo Technical Institute <span>· Sonbhadra, India</span></p>
+                  <ul>
+                    <li>Worked on the backend of an online contest-organizing application.</li>
+                    <li>Debugged errors and improved application stability and UI responsiveness.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section-pad section-border">
+        <div class="container">
+          <div class="projects-heading d-flex flex-wrap justify-content-between align-items-end gap-4">
+            <div class="section-heading mb-0">
+              <span class="section-kicker">Technical projects</span>
+              <h2>Selected <span>projects.</span></h2>
+            </div>
+            <span class="project-count">02 <i>projects</i></span>
+          </div>
+          <div class="row g-4 project-grid">
+            <div class="col-lg-6">
+              <article class="project-card">
+                <div class="project-art cyber-art">
+                  <span class="art-label">THREAT ANALYSIS / ML</span><i class="bi bi-shield-check"></i>
+                  <div class="art-grid"></div>
+                </div>
+                <div class="project-content">
+                  <div class="project-meta"><span>01 / MACHINE LEARNING</span><span>SEP — NOV 2025</span></div>
+                  <h3>Cyber Threat Detection System</h3>
+                  <p>
+                    Built a machine learning pipeline to detect and classify potential cyber threats. Implemented
+                    anomaly detection and predictive modelling, using data preprocessing and model evaluation
+                    techniques.
+                  </p>
+                  <div class="tech-tags">
+                    <span>Python</span><span>Machine Learning</span><span>Scikit-learn</span><span>Pandas</span
+                    ><span>NumPy</span>
+                  </div>
+                  <div class="project-links">
+                    <a class="btn btn-quiet" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub">View on GitHub <i class="bi bi-github"></i></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="project-card">
+                <div class="project-art contest-art">
+                  <span class="art-label">CONTEST MANAGEMENT</span><i class="bi bi-trophy"></i>
+                  <div class="art-grid"></div>
+                </div>
+                <div class="project-content">
+                  <div class="project-meta"><span>02 / BACKEND LOGIC</span><span>JAN — FEB 2022</span></div>
+                  <h3>Online Contest Management Platform</h3>
+                  <p>
+                    Designed and optimized backend logic for an online contest-organizing application. Fixed bugs and
+                    improved application performance and stability.
+                  </p>
+                  <div class="tech-tags"><span>C</span></div>
+                  <div class="project-links">
+                    <a class="btn btn-quiet" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="View this project on GitHub">View on GitHub <i class="bi bi-github"></i></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="education" class="section-pad section-border">
+        <div class="container">
+          <div class="section-heading text-center mx-auto">
+            <h2> <span>Educational</span> </h2>
+          </div>
+          <div class="education-grid">
+            <article class="education-card education-featured">
+              <span class="education-icon"><i class="bi bi-mortarboard"></i></span
+              ><span class="education-date">SEP 2023 — JUN 2026</span>
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <p>Bundelkhand Institute of Engineering and Technology</p>
+              <div class="education-foot"><span>Jhansi, Uttar Pradesh</span><strong>CGPA 7.04/10</strong></div>
+            </article>
+            <article class="education-card">
+              <span class="education-icon"><i class="bi bi-journal-code"></i></span
+              ><span class="education-date">SEP 2020 — JUN 2023</span>
+              <h3>Diploma in Computer Science and Engineering</h3>
+              <p>Government Polytechnic</p>
+              <div class="education-foot"><span>Chopan, Sonbhadra , Uttar Pradesh</span><strong>73.60%</strong></div>
+            </article>
+            <article class="education-card">
+              <span class="education-icon"><i class="bi bi-book"></i></span
+              ><span class="education-date">APR 2019 — FEB 2020</span>
+              <h3>Intermediate (12th)</h3>
+              <p>H.P.S.N.P.I.C</p>
+              <div class="education-foot"><span>Rambagh Chunar,Mirzapur, Uttar Pradesh</span><strong>57%</strong></div>
+            </article>
+            <article class="education-card">
+              <span class="education-icon"><i class="bi bi-book-half"></i></span
+              ><span class="education-date">APR 2017 — FEB 2018</span>
+              <h3>High School (10th)</h3>
+              <p>Seth K.L.J. U.M.V, Dagmagpur, Sindhora</p>
+              <div class="education-foot"><span>Dagmagpur Sindhora ,Mirzapur, Uttar Pradesh</span><strong>70%</strong></div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="section-pad section-border">
+        <div class="container">
+          <div class="contact-panel">
+            <div class="row g-5">
+              <div class="col-lg-5">
+                <span class="section-kicker">Contact</span>
+                <h2>Let’s talk about <span>your next idea.</span></h2>
+                <p class="body-copy">Reach out by email or LinkedIn, or send a message using the form.</p>
+                <div class="contact-method">
+                  <span><i class="bi bi-envelope"></i></span>
+                  <div>
+                    <small>EMAIL</small><a href="mailto:birusrivastava168@gmail.com">birusrivastava168@gmail.com</a>
+                  </div>
+                </div>
+                <div class="contact-method">
+                  <span><i class="bi bi-telephone"></i></span>
+                  <div><small>PHONE</small><a href="tel:+919793427001">+91 9793427001</a></div>
+                </div>
+                <div class="contact-method">
+                  <span><i class="bi bi-linkedin"></i></span>
+                  <div>
+                    <small>LINKEDIN</small
+                    ><a href="https://linkedin.com/in/naman-srivastava9004" target="_blank" rel="noopener noreferrer"
+                      >linkedin.com/in/naman-srivastava9004</a
+                    >
+                  </div>
+                </div>
+                <a
+                  class="btn btn-github contact-github"
+                  href="https://github.com/Nmnsri154"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit GitHub profile (opens in a new tab)"
+                  ><i class="bi bi-github me-2"></i>Visit my GitHub profile</a
+                >
+                <a class="btn btn-quiet resume-contact" href="assets/Naman-Resume.pdf" download
+                  ><i class="bi bi-download me-2"></i>Download resume</a
+                >
+              </div>
+              <div class="col-lg-7">
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="name" class="form-label">Name</label
+                      ><input
+                        class="form-control"
+                        id="name"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="Your name"
+                        required
+                        minlength="2"
+                        maxlength="100"
+                      />
+                      <div class="invalid-feedback">Enter a name with at least 2 characters.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="email" class="form-label">Email</label
+                      ><input
+                        class="form-control"
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="you@example.com"
+                        required
+                        maxlength="254"
+                      />
+                      <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="subject" class="form-label">Subject</label
+                      ><input
+                        class="form-control"
+                        id="subject"
+                        name="subject"
+                        type="text"
+                        placeholder="What’s this about?"
+                        required
+                        minlength="3"
+                        maxlength="150"
+                      />
+                      <div class="invalid-feedback">Enter a subject with at least 3 characters.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="message" class="form-label">Message</label
+                      ><textarea
+                        class="form-control"
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message…"
+                        required
+                        minlength="10"
+                        maxlength="5000"
+                      ></textarea>
+                      <div class="invalid-feedback">Write a message with at least 10 characters.</div>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                      <button class="btn btn-primary-glow" type="submit">
+                        Send message
+                        <i class="bi bi-arrow-up-right ms-2"></i></button
+                      ><span id="formStatus" class="form-status" role="status" aria-live="polite"></span>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <a class="navbar-brand" href="#home"
+            ><span class="brand-mark">N</span> Naman<span class="brand-dot">.</span></a
+          >
+          <p>Software Developer | Web Developer</p>
+          <a class="back-top" href="#home" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> Naman Srivastava</span>
+          <div class="footer-links">
+            <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script type="module" src="js/starscape.js"></script>
+  </body>
+</html>
